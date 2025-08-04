@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه   شیرینی ملکه </title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="app proo.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+@font-face{
+    font-family:'iranyekan';
+    src: url('fonts/IranYekan.ttf')
+    format('truetype')
+    url('fonts/IranYekan.woff')
+    format('woff')
+    url('fonts/IranYekan.woff2')
+    format(woff2);
+    font-weight: normal;
+    font-style: normal;
+}
+body {
+    background-color: #fff5f5;
+    color: #333;
+    line-height: 1.6;
+    font-family: yekan;
+}
+
+
+.shop-main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.category-section {
+    margin-bottom: 40px;
+}
+
+.category-section h2 {
+    text-align: center;
+    color:#d0990d;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f39c12;
+    padding-bottom: 10px;
+}
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.product-item {
+    width: 280px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+}
+
+.product-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #f39c12;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    z-index: 2;
+}
+
+.product-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-details {
+    padding: 15px;
+}
+
+.product-name {
+    font-size: 18px;
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+}
+
+.product-desc {
+    font-size: 14px;
+    color: #7f8c8d;
+    margin: 0 0 15px 0;
+}
+
+.product-price {
+    font-weight: bold;
+    color: #000;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.product-btn {
+    width: 100%;
+    padding: 8px;
+    background: #c6920b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.product-btn:hover {
+    background:#e4a70e;
+ 
+}
+
+.shop-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+
+.cake-item {
+    border-top: 3px solid #eea111;
+}
+
+.traditional-item {
+    border-top: 3px solid #27ae60;
+}
+
+.kolompeh-item {
+    border-top: 3px solid #f39c12;
+}
+
+@media (max-width: 768px) {
+    .product-item {
+        width: 100%;
+        max-width: 350px;
+    }
+    
+    .products-container {
+        gap: 15px;
+    }
+}
+.shop-btn {
+    background: linear-gradient(to right, #d1990c , #f39c12);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(240, 121, 10, 0.3);
+}
+
+.shop-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(230, 118, 14, 0.4);
+}
+    </style>
+</head>
+<body>
+    <header>
+    <div class="logo">
+      <img src="فروشگاه شیرینی.png" alt="فروشگاه شیرینی سنتی ملکه">
+    </div>
+<nav>
+      <ul>
+        <li><a href="index.html">صفحه اصلی</a></li>
+        <li><a href="shop.html">فروشگاه</a></li>
+        <li><a href="abute.html">درباره ما</a></li>
+        <li><a href="cont.html">تماس با ما</a></li>
+      </ul>
+    </nav>
+    <div class="search-cart-contact">
+      <div class="search-box">
+        <input type="text" placeholder="جستجو کنید...">
+        <i class="fas fa-search"></i>
+      </div>
+      <i class="fas fa-phone icon" title="تماس با ما"></i>
+      <i class="fas fa-shopping-cart icon" title="سبد خرید"></i>
+    </div>
+  </header>
+    <main class="shop-main">
+        
+        <section class="category-section">
+            <h2>کیک‌های ویژه</h2>
+            <div class="products-container">
+                
+                <div class="cake-item">
+                
+                    <img src="cake shokolati.jpeg" alt="کیک شکلاتی" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">کیک شکلاتی پریمیوم</h3>
+                        <p class="product-desc">کیک سه طبقه با شکلات بلژیکی</p>
+                        <div class="product-price">250,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                
+                <div class="cake-item">
+                    
+                    <img src="cake miveh.jpeg" alt="کیک میوه‌ای" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">کیک میوه‌ای فصلی</h3>
+                        <p class="product-desc">با میوه‌های تازه و خامه مخصوص</p>
+                        <div class="product-price">180,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                
+                <div class="cake-item">
+                    <img src="cake karamli.jpeg" alt="کیک کاراملی" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">کیک کاراملی</h3>
+                        <p class="product-desc">طعم بی‌نظیر کارامل خانگی</p>
+                        <div class="product-price">210,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                
+                <div class="cake-item">
+                    <img src="cake vanili.jpeg" alt="کیک وانیلی" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">کیک وانیلی</h3>
+                        <p class="product-desc">با وانیل طبیعی ماداگاسکار</p>
+                        <div class="product-price">190,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="category-section">
+            <h2>قطاب‌های سنتی</h2>
+            <div class="products-container">
+                
+                <div class="traditional-item">
+            
+                    <img src="ghotab badam.jpeg" alt="قطاب بادامی" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">قطاب بادامی</h3>
+                        <p class="product-desc">با بادام مرغوب کرمان</p>
+                        <div class="product-price">120,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+
+
+                <div class="traditional-item">
+                    <img src="ghotab pesteh.jpeg" alt="قطاب پسته‌ای" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">قطاب پسته‌ای</h3>
+                        <p class="product-desc">با پسته رفسنجان</p>
+                        <div class="product-price">150,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="category-section">
+            <h2>شیرینی‌های سنتی</h2>
+            <div class="products-container">
+            
+                <div class="traditional-item">
+                    <img src="baghlava.jpeg" alt="باقلوا" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">باقلوا</h3>
+                        <p class="product-desc">به روش سنتی تبریز</p>
+                        <div class="product-price">90,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                
+                <div class="traditional-item">
+                  
+                    <img src="kongdi.jpeg" alt="شیرینی کنجدی" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">شیرینی کنجدی</h3>
+                        <p class="product-desc">با کنجد مرغوب</p>
+                        <div class="product-price">75,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+
+                
+                <div class="traditional-item">
+                    <img src="nan brngi.jpeg" alt="نان برنجی" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">نان برنجی</h3>
+                        <p class="product-desc">به روش اصفهانی</p>
+                        <div class="product-price">65,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="category-section">
+            <h2>کلمپه‌های خوشمزه</h2>
+            <div class="products-container">
+                
+                <div class="kolompeh-item">
+                    <img src="kolompeh zafrani.jpeg" alt="کلمپه کرمانی" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">کلمپه کرمانی</h3>
+                        <p class="product-desc">با خرما و دارچین</p>
+                        <div class="product-price">85,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+                <div class="kolompeh-item">
+                    <img src="kolompeh pesteh.jpeg" alt="کلمپه پسته ای" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">کلمپه پسته ای</h3>
+                        <p class="product-desc">با خرما و دارچین</p>
+                        <div class="product-price">100,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+                <div class="kolompeh-item">
+                    <img src="kolompeh gerdoii.jpg" alt="کلمپه گردویی" class="product-img">
+                    <div class="product-details">
+                        <h3 class="product-name">کلمپه گردویی</h3>
+                        <p class="product-desc">با مغز گردوی تازه</p>
+                        <div class="product-price">95,000 تومان</div>
+                        <button class="product-btn">افزودن به سبد</button>
+                    </div>
+                </div>
+            </main>
+                <footer class="footer">
+                    <div class="footer-container">
+                        <div class="footer-section">
+                            <h3>درباره ما</h3>
+                            <p>شیرینی فروشی ملکه شیرینی ها با 3 سال سابقه در تولید شیرینی های باکیفیت و خوشمزه.</p>
+                            <div class="social-icons">
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-telegram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                        
+                        <div class="footer-section">
+                            <h3>دسترسی سریع</h3>
+                            <ul>
+                                <li><a href="index.html">صفحه اصلی</a></li>
+                                <li><a href="abute.html">درباره ما</a></li>
+                                <li><a href="shop.html">فروشگاه</a></li>
+                                <li><a href="cont.html">تماس با ما</a></li>
+                           
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-section">
+                            <h3>اطلاعات تماس</h3>
+                            <div class="contact-info">
+                                <p><i class="fas fa-map-marker-alt"></i> کرمان,بردسیر,شهرک الغدیر شیرینی فروشی ملکه شیرینی ها</p>
+                                <p><i class="fas fa-phone"></i> 099400000</p>
+                                <p><i class="fas fa-envelope"></i> tavakolizahra@gmail.com</p>
+                                
+                            </div>
+                        </div>
+                    </div>      
+                </footer> 
+    </html>
+    </body>
